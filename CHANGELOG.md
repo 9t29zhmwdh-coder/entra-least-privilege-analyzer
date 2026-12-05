@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.17] - 2026-12-05
+
+### Changed
+
+Dependency and CI updates merged since v1.0.16, each with green checks:
+
+- security(deps): Lockfile auf kompatiblen Stand heben (Dependabot-Warnungen, cargo audit) (#65)
+
+---
+
 ## [1.0.16] - 2026-10-12
 
 ### Changed
